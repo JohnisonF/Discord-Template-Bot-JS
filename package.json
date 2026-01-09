@@ -1,0 +1,17 @@
+{
+  "name": "Discord Bot Template",
+  "version": "1.0.0",
+  "description": "Um template simples para maior organização na criação de um bot discord em js.",
+  "main": "index.js",
+  "dependencies": {
+    "@discordjs/core": "^0.6.0",
+    "discord.js": "^14.25.1",
+    "dotenv": "^16.3.1",
+    "nodemon": "^3.0.1",
+    "pino": "^8.14.1",
+    "pino-pretty": "^10.0.1"
+  },
+  "scripts": {
+    "start": "nodemon index.js"
+  }
+}
